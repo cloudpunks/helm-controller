@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.0.1](https://github.com/cloudpunks/helm-controller/compare/v2.0.0...v2.0.1) (2026-11-30)
+
+* automated dist update [skip ci] ([44c7710](https://github.com/cloudpunks/helm-controller/commit/44c7710ad1a6bdc20e26b058669f1f00f7f086ba))
+* automated dist update [skip ci] ([6d9c998](https://github.com/cloudpunks/helm-controller/commit/6d9c99802143fdaa5fdf7255c6252362e2658395))
+* automated release update [skip ci] ([53029d2](https://github.com/cloudpunks/helm-controller/commit/53029d22cd75f65448e9063df752cd0b3b76571b))
+* automated release update [skip ci] ([e9f8199](https://github.com/cloudpunks/helm-controller/commit/e9f819913df5c52b4e3b7a8f9de0ae5d488a9f47))
+
+### Dependencies
+
+* **patch:** update rancher/helm-controller docker tag to v0.17.10 ([#77](https://github.com/cloudpunks/helm-controller/issues/77)) ([5c0cad8](https://github.com/cloudpunks/helm-controller/commit/5c0cad80af3003e193bbe1c579bffad9d83a9266))
+* **patch:** update rancher/helm-controller docker tag to v0.17.11 ([#78](https://github.com/cloudpunks/helm-controller/issues/78)) ([95fcc37](https://github.com/cloudpunks/helm-controller/commit/95fcc37fa5f9524c929f70d8ee8de44e36b0413a))
+
 ## [2.0.0](https://github.com/cloudpunks/helm-controller/compare/v1.4.0...v2.0.0) (2026-11-02)
 
 ### Dependencies
